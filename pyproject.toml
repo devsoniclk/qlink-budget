@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qlink-budget"
+version = "0.1.0"
+description = "Link budget for modular, distributed fault-tolerant quantum computers: Bell pairs per QEC cycle, channels, distillation and seam fidelity."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+qlink-budget = "qlink_budget.cli:main"
+
+[tool.setuptools]
+packages = ["qlink_budget"]
