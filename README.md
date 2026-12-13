@@ -12,6 +12,12 @@ qlink-budget --scheme single_photon --alpha 0.05 --fiber-km 2
 qlink-budget --fidelity 0.9 --target 0.05 --json
 ```
 
+## Install
+
+```bash
+pip install "git+https://github.com/devsoniclk/qlink-budget.git"
+```
+
 ## Model
 
 Heralded entanglement with two-photon (Barrett-Kok, p = eta^2 / 2) or single-photon (Cabrillo, p = 2 alpha eta, fidelity about 1 - alpha) schemes; fibre loss in dB/km; memory decoherence toward the maximally mixed state; BBPSSW recurrence distillation on Werner states (Bennett et al., PRL 76, 722, 1996); exact binomial sizing so a round runs short of pairs with probability below `--fail-prob`.
